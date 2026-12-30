@@ -1,6 +1,6 @@
 ---
 title: Poem of a Clock-Prison Fetish
-description: Would Yanka sing Nyurka's Song on a privately run space station? On things made by people that come to rule them, and the life that grows in their cracks.
+description: Would Yanka sing Nyurka's Song on a homemade space station?
 publishDate: 2026-12-30T12:58-05:00
 tags:
   - poetry
