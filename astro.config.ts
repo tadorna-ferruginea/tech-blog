@@ -21,8 +21,8 @@ import { expressiveCodeOptions, siteConfig } from "./src/site.config";
 export default defineConfig({
 	site: siteConfig.url,
 	redirects: {
-		"/zh/posts/clock-prison-fetish": "/zh/posts/clock-prison-waste-verse/",
-		"/en/posts/clock-prison-fetish": "/en/posts/clock-prison-waste-verse/",
+		"/zh/posts/clock-prison-waste-verse": "/zh/posts/clock-prison-fetish/",
+		"/en/posts/clock-prison-waste-verse": "/en/posts/clock-prison-fetish/",
 	},
 	image: {
 		domains: ["webmention.io"],
