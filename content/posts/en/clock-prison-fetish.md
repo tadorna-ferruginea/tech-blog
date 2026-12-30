@@ -20,7 +20,7 @@ Bright shop windows display the enemies of the dryer.\
 The park creates tourists, work invents workers.
 
 Bones of steel and glass\
-pierce the city's flesh along the Hudson,\
+jut bare from the city's flesh along the Hudson,\
 and the lights blaze like a high school's in a small Hebei town.
 
 Flowing phalanxes, breathing life,\
