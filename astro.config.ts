@@ -20,6 +20,10 @@ import { expressiveCodeOptions, siteConfig } from "./src/site.config";
 // https://astro.build/config
 export default defineConfig({
 	site: siteConfig.url,
+	redirects: {
+		"/zh/posts/clock-prison-fetish": "/zh/posts/clock-prison-waste-verse/",
+		"/en/posts/clock-prison-fetish": "/en/posts/clock-prison-waste-verse/",
+	},
 	image: {
 		domains: ["webmention.io"],
 	},
