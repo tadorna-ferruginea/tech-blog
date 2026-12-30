@@ -1,6 +1,6 @@
 ---
 title: 钟表监狱的废体诗
-description: 扬卡会在民办空间站唱纽基娜之歌吗？
+description: 扬卡会在民办空间站唱纽尔卡之歌吗？
 publishDate: 2026-12-30T12:58-05:00
 tags:
   - 诗
